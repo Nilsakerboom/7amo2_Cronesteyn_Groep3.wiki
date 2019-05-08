@@ -1,1 +1,7 @@
-Welcome to the 7amo2_Cronesteyn_Groep3 wiki!
+# Planning
+* Bespreken wat we gaan doen en hoe.
+* Tools downloaden en Github delen.
+* Github overzichtelijk maken
+* Rolverdeling
+
+...
