@@ -3,6 +3,7 @@ In week 1 hebben we besproken wat wij allemaal moeten doen, we hebben programmas
 
 Micky:
 Ik heb deze week de laravel applicatie aangemaakt zodat wanneer we kunnen beginnen we meteen aan het werk kunnen ik heb ook het eerste mapje uit de laravel eruit gehaald zodat we meteen bij alle belangrijke stukjes kunnen
+
 Rickert:
 
 
