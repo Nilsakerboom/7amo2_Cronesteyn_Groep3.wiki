@@ -8,4 +8,4 @@ Rickert:
 Deze week heb ik nog niet echt iets kunnen doen, doordat ik op vakantie was, ik heb wel gepraat met mijn groep en ben bij gepraat met waar wij nu mee bezig zijn.
 
 
-Jeroen:
+Jeroen: Ik heb op mijn computer nog wat ontbrekende programma's geïnstalleerd en heb een Whatsapp groepsgesprek aangemaakt zodat we makkelijker contact kunnen houden.
