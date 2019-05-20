@@ -7,3 +7,7 @@ Rond het einde van de week zijn wij verder bezig gegaan met het verbeteren van d
 Nils:
 
 Bezig met documentatie lezen en vooral het project doornemen, niet erg veel gedaan maar we gaan vanaf nu beter contact met het groepje houden en beter werken. Mijn opdracht is de paginas aanmaken, ook de github repo onderhouden.
+
+Micky:
+
+
