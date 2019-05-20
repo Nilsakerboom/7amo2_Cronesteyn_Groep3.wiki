@@ -10,4 +10,6 @@ Bezig met documentatie lezen en vooral het project doornemen, niet erg veel geda
 
 Micky:
 
+Ik heb deze week vooral gewerkt aan huiswerk en niet veel aan project. We hebben nu met iedereen afgesproken dat we wat meer contact gaan hebben en dat we goeie afspraken maken de
+
 
